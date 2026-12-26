@@ -88,3 +88,6 @@
 [submodule "packages/screego-startos"]
 	path = packages/screego-startos
 	url = https://github.com/bobodread876/screego-startos.git
+[submodule "packages/gatus-startos"]
+	path = packages/gatus-startos
+	url = https://github.com/bobodread876/gatus-startos.git
