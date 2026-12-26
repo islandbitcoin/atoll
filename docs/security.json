@@ -164,19 +164,14 @@
     "version": "1.7.5:0"
   },
   "manyfold": {
+    "advisory": "GHSA-w67v-xw8r-x55m",
     "architectures": {
       "aarch64": "6316de58cfb9fabff99d6b6cadf9d268243aa9284f9f3ecf48f0c3ff9ac584c7",
       "x86_64": "062f629f193569c7b606d53b2a4d1446c14f7ea4bd13053acd0ef797d51afd8c"
     },
-    "checked": "2026-12-25",
-    "scans": {
-      "aarch64": "a1d5a09ad1b77efad794924994d7ae403a096718eefdf93f496ae9617fe14de7",
-      "x86_64": "aebfd95431f7ae7caa4966287dcfcd4e108c093b8050d12cf3fb7b49d57b2fda",
-      "browser": "a23a6df697edec023af4323b719722023e5dd41dc1d3732ad0b1cd1a8901d08a",
-      "wrapper": "98341edad0a22de0f6b48883bcb9ca62f11131ec49974131ddecc0a871141e6b"
-    },
+    "checked": "2026-12-26",
     "source": "8130b9712a3b4cd1a49e9c52909b5a73fcedc386",
-    "state": "clear",
+    "state": "review",
     "version": "0.155.0:1"
   },
   "nutcracker": {
