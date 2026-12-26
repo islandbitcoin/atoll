@@ -217,6 +217,22 @@
     "state": "affected",
     "version": "2026.10.2:0"
   },
+  "screego": {
+    "architectures": {
+      "aarch64": "a831c56423410134a1fcaba61c6a703ba9a311af41a2ee0201490588669fb5e2",
+      "x86_64": "023ff181c18ec30ba8472f334050fc2854a1e15a924b82abdf114a95355e2906"
+    },
+    "checked": "2026-12-26",
+    "scans": {
+      "aarch64": "e978369351b9437ca9b488b224a92d94ed68f39b155ec4dfd89154f22faaa605",
+      "browser": "894f0a98c54ef95e8ec87dc9c2765347ca8b73cc1d623a0067bbd315d2936518",
+      "wrapper": "51ba835a8434e81b5219d8a64a37d4499d11b4eaeb2a601cdf4044ad6c22487b",
+      "x86_64": "3febac89012159de9513613234ebf8e0717d287adc22bd26d8262b3244095739"
+    },
+    "source": "e23e4cc5a41d4f8c9debed261d91037f7f56d0fc",
+    "state": "clear",
+    "version": "1.12.6:0"
+  },
   "snipe-it": {
     "architectures": {
       "aarch64": "051456364a76fe9281fafd667a1fa461fb9bcecd7b3173f70c1f698ba715933e",

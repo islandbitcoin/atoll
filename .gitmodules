@@ -85,3 +85,6 @@
 [submodule "packages/torlink-startos"]
 	path = packages/torlink-startos
 	url = https://github.com/bobodread876/torlink-startos.git
+[submodule "packages/screego-startos"]
+	path = packages/screego-startos
+	url = https://github.com/bobodread876/screego-startos.git
