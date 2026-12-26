@@ -88,6 +88,22 @@
     "state": "affected",
     "version": "0.18.4:1"
   },
+  "gatus": {
+    "architectures": {
+      "aarch64": "cdd10ebceeddd2bedd1f487c2ddf839f3fe0d74fb7ac172ef94b791ca4a45fa1",
+      "x86_64": "85611fbf57a2b0a382c0905f5bdef27cadca6250daf2923ca5e4b9e340120261"
+    },
+    "checked": "2026-12-26",
+    "scans": {
+      "aarch64": "f2d75422fc7cb06d0916d3081ea674e06f2052dc6775d660e5a30edf76547436",
+      "browser": "1509cc49b6c48b0fa4c29252aa178324d4f0de9ca74e9ce73594c2f6fa5fdb4a",
+      "wrapper": "51ba835a8434e81b5219d8a64a37d4499d11b4eaeb2a601cdf4044ad6c22487b",
+      "x86_64": "47e3de480dfadfc316711210c7c7261989070f61338049095988164819d3d7e6"
+    },
+    "source": "4109d00d31e50d55839a1ad3d1cc0b042fbfc9b5",
+    "state": "clear",
+    "version": "5.38.0:0"
+  },
   "gokapi": {
     "architectures": {
       "aarch64": "03799b73c40075399336a1baaeccaed9d57bbf1c97febc38040e2dd86b1c4411",
