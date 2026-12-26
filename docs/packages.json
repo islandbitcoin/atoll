@@ -353,6 +353,25 @@
       }
     },
     {
+      "id": "screego",
+      "name": "Screego",
+      "description": "Share your screen directly on a trusted network",
+      "version": "1.12.6:0",
+      "categories": [
+        "files-and-productivity"
+      ],
+      "icon": "https://start9.bobodread.com/icons/blake3/jqw2uwpxfznuho7xvphtb55nbfv325kbboyyelokt6qa4na3boyq.png",
+      "site": "https://screego.net/",
+      "source": "https://github.com/bobodread876/screego-startos",
+      "platforms": [
+        "start9"
+      ],
+      "signedBuilds": {
+        "aarch64": "a831c56423410134a1fcaba61c6a703ba9a311af41a2ee0201490588669fb5e2",
+        "x86_64": "023ff181c18ec30ba8472f334050fc2854a1e15a924b82abdf114a95355e2906"
+      }
+    },
+    {
       "id": "snipe-it",
       "name": "Snipe-IT",
       "description": "Track equipment and who has it.",
