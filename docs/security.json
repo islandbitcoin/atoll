@@ -164,15 +164,20 @@
     "version": "1.7.5:0"
   },
   "manyfold": {
-    "advisory": "GHSA-w67v-xw8r-x55m",
     "architectures": {
-      "aarch64": "6316de58cfb9fabff99d6b6cadf9d268243aa9284f9f3ecf48f0c3ff9ac584c7",
-      "x86_64": "062f629f193569c7b606d53b2a4d1446c14f7ea4bd13053acd0ef797d51afd8c"
+      "aarch64": "d87ddae2989ce274ebe6b6841d43353d0005608b079ff0cd484387f2b16433a6",
+      "x86_64": "1b96ca5aca28a43e2111c6b037f522fff0601599b80d760632d011330af418c7"
     },
     "checked": "2026-12-26",
-    "source": "8130b9712a3b4cd1a49e9c52909b5a73fcedc386",
-    "state": "review",
-    "version": "0.155.0:1"
+    "scans": {
+      "aarch64": "7d3ec4889e5e2080fbb44e57df5eec329e328ddb739c788b616f4568b643e553",
+      "x86_64": "3f9be3b16130308eeacb82a01c258fae6a5f31cec8df269eadc286ab9ea662c4",
+      "browser": "c25b9195045333761e0623951913ebed3f47bdb8915d39f912b4e5ef346c5da1",
+      "wrapper": "fc833cdd61eeef0a1bd319864f389a890de796ffc4c26ae1ba20c6e33c807999"
+    },
+    "source": "b998fe3010f831fe134fd8b4d5ad40c2b8c4dd2c",
+    "state": "clear",
+    "version": "0.155.0:2"
   },
   "nutcracker": {
     "architectures": {
