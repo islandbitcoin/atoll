@@ -271,10 +271,10 @@
       "id": "manyfold",
       "name": "Manyfold",
       "description": "A private library for 3D printing",
-      "version": "0.155.0:1",
+      "version": "0.155.0:2",
       "signedBuilds": {
-        "aarch64": "6316de58cfb9fabff99d6b6cadf9d268243aa9284f9f3ecf48f0c3ff9ac584c7",
-        "x86_64": "062f629f193569c7b606d53b2a4d1446c14f7ea4bd13053acd0ef797d51afd8c"
+        "aarch64": "d87ddae2989ce274ebe6b6841d43353d0005608b079ff0cd484387f2b16433a6",
+        "x86_64": "1b96ca5aca28a43e2111c6b037f522fff0601599b80d760632d011330af418c7"
       },
       "categories": [
         "files-and-productivity"
